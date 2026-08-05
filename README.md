@@ -1,7 +1,7 @@
 # PreviewArgumentsExample
 
 An example project for [Preview Multiple SwiftUI View States with
-`#Preview(arguments:)`](https://www.artemnovichkov.com/blog/previewing-swiftui-states-with-preview-arguments)
+`#Preview(arguments:)`](https://artemnovichkov.com/blog/previewing-swiftui-states-with-preview-arguments)
 blog post.
 
 <p align="center">
@@ -10,7 +10,7 @@ blog post.
 
 ## Author
 
-Artem Novichkov, https://www.artemnovichkov.com/
+Artem Novichkov, https://artemnovichkov.com/
 
 ## License
 
